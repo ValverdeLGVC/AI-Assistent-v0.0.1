@@ -1,0 +1,9 @@
+{
+  "name": "Copiloto TI Flutuante - Assistente com Visão de Tela",
+  "description": "Assistente de TI flutuante com visão de tela em tempo real, suporte técnico inteligente, geração de comandos e registro automático de logs de intervenção usando planos gratuitos de IA.",
+  "requestFramePermissions": [
+    "display-capture",
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
